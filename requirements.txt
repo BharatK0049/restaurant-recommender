@@ -1,0 +1,12 @@
+# Data & ML
+pandas
+numpy
+scikit-learn
+lightgbm
+
+# Streamlit app
+streamlit
+plotly
+
+# Notebooks
+ipykernel

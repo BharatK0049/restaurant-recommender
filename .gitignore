@@ -1,0 +1,32 @@
+# ── Python ──────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# ── Jupyter ──────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── Model artifacts ───────────────────────────────
+streamlit_app/model.pkl
+streamlit_app/scaler.pkl
+streamlit_app/label_encoder.pkl
+streamlit_app/train_columns.pkl
+streamlit_app/train_table.pkl
+
+# ── Data files ────────────────────────────────────
+streamlit_app/train_orders.csv
+streamlit_app/customers.csv
+streamlit_app/vendors.csv
+processed/
+Train/
+Test/
+
+# ── Outputs ───────────────────────────────────────
+outputs/
+
+# ── OS junk ───────────────────────────────────────
+.DS_Store
+Thumbs.db
