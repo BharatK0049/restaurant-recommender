@@ -19,22 +19,22 @@ st.set_page_config(
 # ── Load artifacts ─────────────────────────────────────────────────────────
 @st.cache_resource
 def load_artifacts():
-    with open("streamlit_app/model.pkl", "rb") as f:
+    with open("model.pkl", "rb") as f:
         model = pickle.load(f)
-    with open("streamlit_app/scaler.pkl", "rb") as f:
+    with open("scaler.pkl", "rb") as f:
         scaler = pickle.load(f)
-    with open("streamlit_app/label_encoder.pkl", "rb") as f:
+    with open("label_encoder.pkl", "rb") as f:
         le = pickle.load(f)
-    with open("streamlit_app/train_columns.pkl", "rb") as f:
+    with open("train_columns.pkl", "rb") as f:
         train_cols = pickle.load(f)
     return model, scaler, le, train_cols
 
 @st.cache_data
 def load_training_data():
-    train_table = pd.read_pickle("streamlit_app/train_table.pkl")
-    orders      = pd.read_csv("streamlit_app/train_orders.csv", low_memory=False)
-    customers   = pd.read_csv("streamlit_app/customers.csv")
-    vendors     = pd.read_csv("streamlit_app/vendors.csv")
+    train_table = pd.read_pickle("../../processed/train_table.pkl")
+    orders      = pd.read_csv("../../processed/train_orders_clean.csv", low_memory=False)
+    customers   = pd.read_csv("../../processed/train_customers_clean.csv")
+    vendors     = pd.read_csv("../../processed/train_vendors_clean.csv")
     return train_table, orders, customers, vendors
 
 model, scaler, le, train_cols = load_artifacts()
