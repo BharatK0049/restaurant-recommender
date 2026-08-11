@@ -120,8 +120,5 @@ pandas
 numpy
 scikit-learn
 lightgbm
-bertopic
-sentence-transformers
-gensim
 matplotlib
 ```
